@@ -1,27 +1,40 @@
-# Customer 360 Data Engineering Pipeline
+# Customer 360 Analytics Platform
 
-A local Python pipeline that turns the Olist e-commerce datasets into one profile per customer.
+## Project Overview
 
-## Layers
-- **Bronze:** ingests nine raw Olist datasets
-- **Silver:** validates customers, orders, order items and payments
-- **Gold:** builds the Customer 360 table
+An end-to-end Data Engineering portfolio project
+using the Olist Brazilian E-Commerce dataset.
 
-## How to run
-Run from the project root, with the Olist data in place (not included in this repository):
+## Business Objective
 
-    python scripts/ingest_olist_bronze.py
-    python scripts/validate_olist_customers.py
-    python scripts/validate_olist_orders.py
-    python scripts/silver_order_items.py
-    python scripts/silver_payments.py
-    python scripts/build_customer360_gold.py
-    python tests/check_gold.py
+Build a unified customer profile by integrating
+customer, order, order-item and payment information.
 
-## Results
-- 96,096 unique customers and 99,441 orders
-- Silver and Gold payment totals match (16,008,872.12)
-- No customers with mismatched order counts or spending
+## Current Implementation
 
-## Next
-Azure Databricks (PySpark) and Azure Data Factory (planned)
+- Python-based data profiling
+- Bronze CSV ingestion
+- Silver data validation
+- Customer 360 Gold dataset
+- Source-to-Gold payment reconciliation
+
+## Planned Cloud Implementation
+
+- Azure Data Factory
+- Azure Data Lake Storage Gen2
+- Azure Databricks
+- PySpark
+- Delta Lake
+- Automated pipeline orchestration
+
+## Dataset
+
+Brazilian E-Commerce Public Dataset by Olist.
+
+Source:
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+## Project Status
+
+Local pipeline implemented.
+Azure cloud implementation in progress.
